@@ -1,4 +1,4 @@
-# 🗺️ Informatik-Schnuppertag bei IGI-Backend in der swisstopo
+# 🗺️ Informatik-Schnuppertag bei IGI-Backend
 
 **Willkommen! Heute bist du Plattformentwickler/in.**
 
