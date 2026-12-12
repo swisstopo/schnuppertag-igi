@@ -8,7 +8,7 @@
 
 <br>
 
-![Challenge 1](/schnuppertag-igi/linux/img/ubuntu-raspberrypi.drawio.png)
+![Challenge 1](../img/ubuntu-raspberrypi.drawio.png)
 
 ## 🎯 Deine Mission
 
