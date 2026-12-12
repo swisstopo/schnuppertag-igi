@@ -1,4 +1,4 @@
-# 🐧 Linux-Challenge
+# 🐧 Linux-Workshop
 
 Mache dir keine Sorge, wenn du noch nie mit Linux gearbeitet hast.  
 Wir gehen alles Schritt für Schritt gemeinsam durch.  
