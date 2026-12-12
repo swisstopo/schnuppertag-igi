@@ -1,42 +1,41 @@
-# Dein Schnuppertag bei der swisstopo
+# 🗺️ Informatik-Schnuppertag bei IGI-Backend in der swisstopo
 
-**Willkommen! Heute bist du Plattformentwickler oder Plattformentwicklerin.**
+**Willkommen! Heute bist du Plattformentwickler/in.**
 
 In diesem Repository findest du alle Unterlagen und praktischen Übungen für deinen Schnuppertag.  
 
 Du wirst verschiedene Technologien kennenlernen, neue Fähigkeiten entdecken und praktische Erfahrungen sammeln.
 
-Der Workshop ist in zwei Themenbereiche unterteilt:
+Dafür haben wir zwei Workshops für dich vorbereitet:
 
-## 🐧 Linux
+## 🐧 Linux-Workshop
 
-Lerne Linux kennen und installiere Ubuntu Desktop auf einem Raspberry Pi 5.
+Richte deinen eigenen Raspberry Pi 5 ein und sammle erste praktische Erfahrungen mit Linux.
 
-Du wirst lernen, wie man:
+⭐ Das Wichtigste in Kürze, hier lernst du:
 
-Ein Betriebssystem installiert und konfiguriert.
-Einen Raspberry Pi einrichtet.
-Anwendungen installiert.
-Sich im Linux-Dateisystem bewegt.
-Dateien und Verzeichnisse über das Terminal verwaltet.
-Die wichtigsten Linux-Befehle verwendet.
+- Das Ubuntu-Betriebssystem zu installieren und zu konfigurieren.
+- Anwendungen zu installieren.
+- Dich im Dateisystem zu bewegen.
+- Dateien und Verzeichnisse über das Terminal zu verwalten.
+- Die wichtigsten Linux-Befehle zu verwenden.
 
-➡️ Zum Linux-Workshop
+🚀 [Zum Linux-Workshop](linux/README.md)
 
-## ☁️ Cloud
+<br>
+
+## ☁️ Cloud-Workshop
 
 Entdecke die Welt des Cloud Computing und lerne die Grundlagen moderner Cloud-Technologien anhand praktischer Übungen kennen.
 
-➡️ Zum Cloud-Workshop
+⭐ Das Wichtigste in Kürze, hier lernst du:
 
-___
+- Ein Bild in die Cloud hochzuladen.
+- Deinen eigenen Server zu erstellen.
+- Eine eigene Webseite zu veröffentlichen.
 
-🎯 Unser Ziel
+🚀 [Zum Cloud-Workshop](cloud/README.md)
 
-Hab keine Angst davor, Dinge auszuprobieren!
-
-Der beste Weg, etwas zu lernen, ist, es selbst auszuprobieren. Mach dir Notizen, stelle Fragen, experimentiere und entdecke, wie alles funktioniert.
+<br>
 
 **Viel Spass beim Ausprobieren!**  
-
-Fehler gehören in der IT dazu. Entscheidend ist, wie du herausfindest, woran es liegt.

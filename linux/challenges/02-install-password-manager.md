@@ -1,5 +1,13 @@
 # 🔐 Challenge 2: Passwortmanager installieren
 
+**Dauer:** ca. 10 Minuten  
+**Schwierigkeit:** ⭐ Einfach
+
+- ⬅️ [Zum Linux-Workshop](../README.md)
+- ⬅️ [Zur Startseite](../../README.md)  
+
+---
+
 Du wirst in diesem Challenge dein ersten Passwortmanager installieren, und zwar KeePassXC.  
 
 KeePassXC ist einen Open-Source-Passwortmanager, mit dem du deine Passwörter sicher in einer verschlüsselten Datenbank speichern kannst. Dafür: 
@@ -16,8 +24,12 @@ Was passiert?
 
 Cancel mit ```CTRL + C``` und versuche es nun mit: ```CTRL + SHIFT + V```
 
-✍️ Notiere:
+<details>
+<summary>✍️ Notiere:</summary>
+
 - Mit welcher Tastenkombination kannst du Text im Terminal einfügen?
+
+</details>
 
 ## 🔐 KeePassXC konfigurieren
 
@@ -34,10 +46,22 @@ Wenn du nicht weiterkommst, kannst du immer um Hilfe fragen.
 
 ✅ Best-Practice: Du merkst dir nur dein Master-Passwort. Alle andere Passwörter gehören im Passwortmanager.
 
-💡 Erklärung:
+<details>
+<summary>💡 Erklärung:</summary>
+
 - Open-Source: Es bedeutet, dass der Quellcode einer Software öffentlich zugänglich ist. Jeder darf ihn einsehen und nutzen.
 
-✍️ Notiere:
+</details>
+
+<details>
+<summary>✍️ Notiere:</summary>
+
 - Mit welchem Befehl kannst du Anwendungen installieren?
 
-➡️ Wenn du fertig bist kannst du mit dem [Challenge 3](/schnuppertag-igi/linux/challenges/03-linux-befehle.md) weitermachen. 
+</details>
+
+Jetzt kannst du
+
+➡️ [Zum Challenge 3: Erste Linux-Befehlen lernen](03-linux-befehle.md#).  
+⬅️ [Zum Linux-Workshop](../README.md).  
+⬅️ Oder [zur Startseite](../README.md).

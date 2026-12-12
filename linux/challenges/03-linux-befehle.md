@@ -1,15 +1,23 @@
+# 💻 Challenge 3: Erste Linux-Befehlen lernen
 
-# 💻 Challenge 3: Erste Schritte mit Linux-Befehlen
+**Dauer:** ca. 40 Minuten  
+**Schwierigkeit:** ⭐⭐ Normal
+
+- ⬅️ [Zum Linux-Workshop](../README.md)
+- ⬅️ [Zur Startseite](../../README.md)  
+
+---
 
 Jetzt geht es richtig los!  
 
-Wir entdecken einige grundlegende Linux-Befehle. Öffne dein Terminal und probiere alles selbst aus.  
+Du entdeckst einige grundlegende Linux-Befehle. Öffne dein Terminal und probiere alles selbst aus.  
 
 Versuche nicht nur, die Befehle zu kopieren. Finde heraus, was sie bewirken.  
 
+<br>
+
 ## 🧩 Aktivität 1: Dateien und Verzeichnisse erstellen
 
-Jetzt erstellt du deine ersten eigenen Dateien und Verzeichnisse!  
 
 ### 📁 Ein Verzeichnis erstellen
 
@@ -19,9 +27,13 @@ Um den Inhalt des aktuellen Verzeichnisses anzuzeigen schreibe: ```ls```
 
 Kannst du deinen neuen Ordner sehen?  
 
+<br>
+
+---
+
 ### 📄 Eine Datei erstellen
 
-Unter Linux kannst du Dateien auf viele verschiedene Arten erstellen. Eine davon ist die Verwendung des Programms Nano.  
+Unter Linux kannst du Dateien auf viele verschiedene Arten erstellen. Eine davon ist mit dem Programm ```nano```.  
 
 Probiere es selbst aus: Erstelle eine Text-Datei Names "Text1" mit ```nano <file_name>.txt``` und dann schreibe etwas hinein.  
 
@@ -35,14 +47,19 @@ Dann beachte die Folgende Anweisungen:
 
 Zeige nun den Inhalt des Verzeichnisses an: ```ls```  
 
-✍️ Notiere:
+<details>
+<summary>✍️ Notiere:</summary>
+
 - Was kannst du mit dem Befehl ```ls``` machen?
 
-### 🚀 Zum Spass: Verstecke und entdecke Dateien
+</details>
+
+<details>
+<summary>🚀 Zum Spass: Aufgabe 1 - Verstecke und entdecke Dateien</summary>
 
 Unter Linux können Dateien versteckt werden, indem ihr Name mit einem Punkt (.) beginnt.
 
-1. Erstelle eine solche Text-Datei mit nano: ```nano .das_ist_eine_geheime_datei.txt```
+1. Erstelle eine versteckte Text-Datei mit: ```nano .das_ist_eine_geheime_datei.txt```
 2. Schreibe etwas hinein und speichere die Datei.
 3. Führe nun folgenden Befehl aus: ```ls```
 
@@ -50,8 +67,13 @@ Kannst du deine versteckte Datei sehen? Wahrscheinlich nicht!
 
 Versuche es stattdessen mit: ```ls -lisa```
 
-✍️ Notiere:
-- Was hat sich verändert?
+✍️ Notiere: Was hat sich verändert?
+
+</details>
+
+<br>
+
+---
 
 ### 🔍 Dateiinhalt anzeigen
 
@@ -59,21 +81,27 @@ Manchmal müssen wir den Inhalt von einer Datei lesen, anstatt die Datei mit Nan
 
 Lese den Inhalt von deiner Datei mit: ```cat <file_name>.txt```
 
-### 🚀 Zum Spass: Taste-TAB
+
+<details>
+<summary>🚀 Zum Spass: Aufgabe 2 - Taste-TAB</summary>
+
 1. Versuche es nochmals, aber jetzt, während du den Dateinamen eingibst, drucke die TAB-Taste.
-2. Beispiel: ```cat my_fil + TAB```
+2. Beispiel: ```cat <file_na + TAB```
 
-✍️ Notiere:
-- Was passiert?
-
+✍️ Notiere: Was passiert?  
 💡 Erklärung: Mit TAB kannst du Datei- und Verzeichnisnamen automatisch vervollständigen lassen.
 
+</details>
+
+<br>
+
+---
 
 ## 🧩 Aktivität 2: Im Dateisystem navigieren
 
 Linux verwendet ein hierarchisches Dateisystem, das aus Verzeichnissen und Dateien besteht.
 
-Lass uns herausfinden, wie wir uns darin bewegen können.
+Finde heraus, wie du dich darin bewegen kannst.
 
 Probiere folgende Befehle aus:
 
@@ -84,33 +112,52 @@ Probiere folgende Befehle aus:
 |```cd <folder_name>```|Wechselt in das <folder_name>-Verzeichnis.<br> Beispiel: ```cd Desktop```|
 |```cd ...```|Wechselt ein Verzeichnis nach oben.|
 
-### 🚀 Zum Spass:
+
+<details>
+
+<summary>🚀 Zum Spass: Aufgabe 3 - Tree installieren</summary>
+
 1. Installiere das Programm tree mit ```sudo apt install tree```
 2. In deinem Home-Verzeichnis führe den Befehl aus: ```tree```
 
-✍️ Notiere:
-- Was kannst du mit ```tree``` machen?
+✍️ Notiere: Was kannst du mit ```tree``` machen?
 
-### 🚀 Zum Spass 2:
-1. Finde mit pwd heraus, wo du dich gerade befindest.
-2. Navigiere mit cd durch verschiedene Verzeichnisse.
-3. Gehe mit ```cd ..``` wieder zurück.
+</details>
 
-✍️ Notiere:
-- Findest du die Navigation schwierig?
+<details>
 
-## Aktivität 3 – Dateien kopieren, verschieben und löschen
+<summary>🚀 Zum Spass: Aufgabe 4 - Navigation in Linux</summary>
+
+1. Finde mit ```pwd``` heraus, wo du dich gerade befindest.
+2. Navigiere mit ```cd``` durch verschiedene Verzeichnisse.
+3. Gehe mit ```cd ..``` eine Stufe zurück.
+
+✍️ Notiere: Findest du die Navigation in Linux schwierig? Warum?
+
+</details>
+
+<br>
+
+---
+
+## 🧩 Aktivität 3 – Dateien kopieren, verschieben und löschen
 
 Jetzt weisst du, wie du Dateien und Verzeichnisse erstellst, nun wirst du lernen, wie du sie verwaltest.
 
-## 📄+📄 Eine Datei kopieren
+<br>
+
+### 📄+📄 Eine Datei kopieren
 1. Erstelle eine Kopie deiner Textdatei mit einem anderen Namen: ```cp <file_name>.txt <file_name>2.txt```
 2. Zeige den Inhalt des Verzeichnisses an: ```ls```
 3. Überprüfe, ob die kopierte Datei denselben Inhalt hat: ```cat <file_name>2.txt```
 
 Hat die Kopie den gleichen Inhalt wie die Original-Datei?  
 
-## 📄/📁->🗑️ Eine Datei oder einen Verzeichnis löschen
+<br>
+
+---
+
+### 📄/📁->🗑️ Eine Datei oder einen Verzeichnis löschen
 
 Jetzt löschen wir die Kopie: ```rm <file_name>2.txt```  
 
@@ -122,129 +169,53 @@ Jetzt erstelle einen Ordner ```"delete_me"``` und lass es im Terminal anzeigen.
 
 Lösche es mit ```rm "delete_me"```
 
-Hat es funktioniert?
+Hat es funktioniert? Recherchiere Online den Unterschied zwischen ```rm``` und ```rm -r```
 
-## 📁->📁 Verzeichnisse verschieben
+<br>
 
-Verschiebe deinen Ordner in das Verzeichnis Documents.
+---
 
-Wechsle zuerst zurück auf deinen Desktop:
+### 📁->📁 Verzeichnisse verschieben
 
-bash
-cd ~/Desktop
+Um ein Verzeichnis zu verschieben brauchst du den Befehl ```mv```. Probiere es aus:  
 
+1. Wechsle zuerst zurück auf deinen Home-Verzeichnis.
+2. Erstelle ein Ordner ```folder_name```.
+3. Verschiebe deinen Ordner in deinen Documenten: ```mv folder_name ~/Documents/```  
 
-Verschiebe deinen Ordner:
+Hat es funktioniert?  
 
-bash
-mv mein_erster_ordner ~/Documents/
+<br>
 
+---
 
-Wechsle in Documents:
+### 🧩 Aktivität 4 – Die Befehlshistorie entdecken
 
-bash
-cd ~/Documents
+Wusstest du, dass Linux sich viele der Befehle merkt, die du bereits ausgeführt hast?  
 
+Führe folgenden Befehl aus: ```history```  
 
-Überprüfe, ob dein Ordner dort vorhanden ist:
+Du solltest nun eine Liste deiner zuvor ausgeführten Befehle sehen.  
 
-bash
-ls
+Jetzt kombiniere diese zwei Befehle: ```history | grep <etwas_aus_der_liste>```  
 
-Schritt 4 – Ein Verzeichnis löschen
+Zum Beispiel: ```history | grep mkdir```  
 
-Versuche nun, dein Verzeichnis zu löschen:
+Was passiert?  
 
-bash
-rm mein_erster_ordner
+<details>
 
+<summary>💡 Erklärung: </summary>
 
-Hat es funktioniert?
+- Der Befehl ```history``` in Linux zeigt dir eine Liste der Befehle, die du zuvor im Terminal eingegeben hast.
+- Das Symbol | nennt man Pipe. Damit kannst du die Ausgabe eines Befehls als Eingabe an einen anderen Befehl weitergeben.
 
-Wahrscheinlich nicht!
+</details>
 
-Der Grund dafür ist, dass das Verzeichnis noch Dateien enthält.
+<br>
 
-Versuche es stattdessen mit:
+Jetzt kannst du
 
-bash
-rm -r mein_erster_ordner
-
-
-Damit wird das Verzeichnis inklusive seines gesamten Inhalts gelöscht.
-
-⚠️ Achtung bei rm -r! Dieser Befehl löscht Verzeichnisse und deren Inhalte rekursiv. Überprüfe immer genau, was du löschst, bevor du den Befehl ausführst.
-
-📝 Mach dir Notizen: Was ist der Unterschied zwischen cp, mv und rm?
-
-Aktivität 4 – Die Befehlshistorie entdecken
-
-Befehle: history und grep
-
-Wusstest du, dass Linux sich viele der Befehle merkt, die du bereits ausgeführt hast?
-
-Lass uns diese Funktion entdecken!
-
-Schritt 1 – Die Befehlshistorie anzeigen
-
-Führe folgenden Befehl aus:
-
-bash
-history
-
-
-Du solltest nun eine Liste deiner zuvor ausgeführten Befehle sehen.
-
-Schritt 2 – In der Befehlshistorie suchen
-
-Jetzt kombinieren wir zwei Befehle:
-
-bash
-history | grep something
-
-
-Ersetze something durch ein Wort oder einen Befehl, den du zuvor verwendet hast.
-
-Zum Beispiel:
-
-bash
-history | grep mkdir
-
-
-Was passiert?
-
-💡 Tipp: Das Symbol | nennt man Pipe. Damit kannst du die Ausgabe eines Befehls als Eingabe an einen anderen Befehl weitergeben.
-
-📝 Mach dir Notizen:
-
-Was macht history?
-Was macht grep?
-Wofür wird | verwendet?
-1. 🎉 Herzlichen Glückwunsch!
-
-Du hast deine ersten Schritte in der Linux-Welt erfolgreich gemeistert!
-
-Heute hast du gelernt, wie man:
-
-Ubuntu auf einem Raspberry Pi installiert.
-Einen Linux-Desktop konfiguriert.
-Eine Netzwerkverbindung herstellt.
-Das Betriebssystem aktualisiert.
-Die erste Anwendung installiert.
-Sich im Linux-Dateisystem bewegt.
-Dateien und Verzeichnisse erstellt, kopiert, verschiebt und löscht.
-Die eigene Befehlshistorie untersucht.
-Wie geht es weiter?
-
-Falls du noch Zeit hast, können wir gemeinsam weitere Linux-Themen entdecken!
-
-Du kannst:
-
-Fragen zu den behandelten Themen stellen.
-Die gelernten Befehle nochmals üben.
-Neue Linux-Befehle ausprobieren.
-Ubuntu selbstständig erkunden und herausfinden, was noch alles möglich ist.
-
-Denk daran: Der beste Weg, Linux zu lernen, ist Linux selbst zu benutzen!
-
-Viel Spass beim Ausprobieren! 🚀
+➡️ [Zur letzten Seite](04-glückwunsch.md#-herzlichen-glückwunsch).  
+⬅️ [Zum Linux-Workshop](../README.md).  
+⬅️ Oder [zur Startseite](../README.md).

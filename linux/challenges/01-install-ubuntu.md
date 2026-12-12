@@ -1,10 +1,22 @@
-# 💿 Challenge 1: Install Ubuntu Desktop 26.10 auf dem Raspberry Pi
+# 💿 Challenge 1: Ubuntu Desktop 26.10 auf dem Raspberry Pi installieren
+
+**Dauer:** ca. 20 Minuten  
+**Schwierigkeit:** ⭐⭐ Normal
+
+- ⬅️ [Zum Linux-Workshop](../README.md)
+- ⬅️ [Zur Startseite](../../README.md)  
+
+<br>
 
 ![Challenge 1](/schnuppertag-igi/linux/img/ubuntu-raspberrypi.drawio.png)
 
+## 🎯 Deine Mission
+
+Installiere, konfiguriere und aktualisiere Ubuntu 26.10 auf einem Raspberry Pi 5.
+
 ## Vorbereitung
 
-Zuerst müssen wir das Betriebssystem für unseren Raspberry Pi herunterladen und eine bootable SD-Karte bereitstellen.  
+Zuerst musst du das Ubuntu-Betriebssystem herunterladen und eine bootable SD-Karte bereitstellen.  
 
 Dafür benötigst du den LenovoThinkpad.
 
@@ -13,14 +25,22 @@ Dafür benötigst du den LenovoThinkpad.
 |Image Herunterladen|In https://ubuntu.com/download/raspberry-pi suche nach Ubuntu 26.10 und installiere die Desktop Version.|Dies kann ein paar Minuten dauern. <br>Du darfst den nächsten Schritt machen.|
 |Install **Imager**|Besuche die Webseite https://www.raspberrypi.com/documentation/computers/imager.html#install-imager. <br>Klicke auf "Other Linux distributions"<br>Führe im Terminal die Befehle aus.|Wenn ```chmod +x imager_<version>_amd64.AppImage``` nicht funktioniert, schreibe das Wort ```sudo``` vor dem Befehl.<br>Vergiss auch nicht die Versionnummer anzupassen.|
 
-💡 Erklärung:
-- Mit dem **Imager** schreibst du das Ubuntu Image (Betriebssystem), das du heruntergeladen hast, auf die SD-Karte.
+<details>
+<summary>💡 Erklärung:</summary>
 
-✍️ Notiere:
+- Mit dem **Imager** schreibst du das Ubuntu Image (Betriebssystem), das du heruntergeladen hast, auf die SD-Karte.  
+
+</details>
+
+<details>
+<summary>✍️ Notiere:</summary>
+
 - sudo: Führt einen Befehl mit Administratorrechten aus.
 - chmod: Ändert die Zugriffsrechte einer Datei. Mit ```chmod +x``` machst du eine Datei ausführbar.
 
-## Bootfähige SD-Karte vorbereiten
+</details>
+
+## 💾 Bootfähige SD-Karte vorbereiten
 
 Öffne Raspberry Pi Imager und verwende folgende Einstellungen:
 
@@ -33,9 +53,9 @@ Dafür benötigst du den LenovoThinkpad.
 
 ⚠️ Achte darauf, dass beim Schreiben des Images alle bisherigen Daten auf der SD-Karte gelöscht werden.
 
-## Ubuntu einrichten
+## ⚙️ Ubuntu einrichten
 
-Stecke die SD-Karte in deinen Raspberry Pi 5 und starte den Computer.  
+Stecke die SD-Karte in den Raspberry Pi und starte ihn.  
 
 Beachte, dass du Mouse, Tastatur und Monitor angeschlossen hast.  
 
@@ -57,21 +77,26 @@ Dann folge die nächste Schritten:
 
 ## 🌐 Netzwerk konfigurieren
 
-Jetzt verbindest du den Raspberry Pi mit dem Netzwerk.
+Jetzt verbindest du den Raspberry Pi mit dem Netzwerk: **gov-public**  
 
-Wie würdest du es machen? Wenn du nicht weiterkommst, bitte um Hilfe.  
+Teste dann die Verbindung, indem du nach https://map.geo.admin.ch/ 🗺️ suchst.  
 
-SSDI: gov-public
+Hast du es geschafft? Jetzt finde die IP-Adresse heraus. 
 
-Hast du es geschafft? Jetzt finde die IP-Adresse heraus.  
+<details>
+<summary>💡 Hinweis:</summary>
 
-Öffne das Terminal und führe folgenden Befehl aus: ```ip addr```
+- Öffne das Terminal und führe folgenden Befehl aus: ```ip addr```
 
-✍️ Notiere:
+</details><br>
+
+<details>
+<summary>✍️ Notiere:</summary>
+
 - Was kann ich mit ```ip addr``` tun?
 - Was ist deine IP-Addresse?
 
-Teste die Netzwerkverbindung, indem du nach https://map.geo.admin.ch/ suchst.
+</details>  
 
 
 ## 🔄 Ubuntu aktualisieren
@@ -86,14 +111,21 @@ Bevor wir Anwendungen installieren, stellen wir sicher, dass unser System auf de
 |```sudo apt upgrade```|Installierte Pakete aktualisieren|
 |```sudo snap refresh```|Snap-Anwendungen aktualisieren|
 
-💡 Erklärung:
+<details>
+<summary>💡 Erklärung:</summary>
 
 - apt: Es ist der klassische Paketmanager von Ubuntu und Debian.
 - snap: Es ist ein moderneres Paketformat, das von Canonical entwickelt wurde.
 - Paketmanager: Es ist ein Programm, das die Installation, Aktualisierung und Deinstallation von Software auf deinem Betriebssystem verwaltet.
 
-✍️ Notiere:
+</details>
+
+<details>
+<summary>✍️ Notiere:</summary>
+
 - Mache dir Notizen von dem, was du gelernt hast.
+
+</details>
 
 ## 🎨 Last but not least: Desktop personalisieren
 
@@ -104,6 +136,10 @@ Jetzt kannst du Ubuntu nach deinen eigenen Vorstellungen gestalten!
 
 Es gibt keine falsche Wahl. Mach dich mit deinem neuen Desktop vertraut!
 
-➡️ Wenn du fertig bist kannst du mit dem [Challenge 2](/schnuppertag-igi/linux/challenges/02-install-password-manager.md) weitermachen.  
+<br>
 
-Viel Spass 🚀
+Jetzt kannst du
+
+➡️ [Zum Challenge 2: Passwortmanager installieren](02-install-password-manager.md).  
+⬅️ [Zum Linux-Workshop](../README.md).  
+⬅️ Oder [zur Startseite](../README.md).
